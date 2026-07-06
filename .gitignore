@@ -1,0 +1,4 @@
+server.key
+server.key.pub
+honeypot_log.txt
+__pycache__/
